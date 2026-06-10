@@ -1,0 +1,60 @@
+{
+  "name": "@easypayment/webhook-debugger",
+  "version": "1.0.0",
+  "description": "A powerful webhook debugger for the Easy Payment Gateway — real-time dashboard, signature verification, event replay, payload diffing, and more.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "easypayment-webhook-debugger": "./bin/easypayment-webhook-debugger.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && cp -r src/ui/static dist/ui/static",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "lint": "eslint src --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "webhook",
+    "debugger",
+    "easy-payment",
+    "payment-gateway",
+    "hmac",
+    "signature-verification",
+    "dashboard",
+    "real-time",
+    "websocket",
+    "replay"
+  ],
+  "author": "Easy Payment",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/easypayment/webhook-debugger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/easypayment/webhook-debugger/issues"
+  },
+  "homepage": "https://github.com/easypayment/webhook-debugger#readme",
+  "dependencies": {
+    "express": "^4.18.2",
+    "chalk": "^4.1.2",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/express": "^4.17.21",
+    "@types/ws": "^8.5.10",
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

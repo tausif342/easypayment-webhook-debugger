@@ -1,0 +1,1 @@
+{"version":3,"file":"Dashboard.d.ts","sourceRoot":"","sources":["../../src/ui/Dashboard.ts"],"names":[],"mappings":"AAGA;;;;;;;GAOG;AACH,qBAAa,SAAS;IACpB,OAAO,CAAC,QAAQ,CAAC,IAAI,CAAS;gBAElB,MAAM,EAAE,MAAM,EAAE,WAAW,EAAE,MAAM;IAiF/C,uCAAuC;IACvC,MAAM,IAAI,MAAM;CAGjB"}
